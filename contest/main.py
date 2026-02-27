@@ -9,6 +9,7 @@ def create_phone_number(lst: list) -> str:
     return f"({area}) {middle}-{last}"
 
 
+
 def duplicate_encode(text: str) -> str:
     """Решение для Задачи 2"""
     
@@ -23,6 +24,7 @@ def duplicate_encode(text: str) -> str:
         else:
             result.append(')')
     return ''.join(result)
+
 
 
 def is_valid_walk(walk: list) -> bool:
@@ -46,12 +48,14 @@ def is_valid_walk(walk: list) -> bool:
 
 
 
+
 def move_zeros(lst: list) -> list:
     """Решение для Задачи 4"""
 
     non_zeros = [x for x in lst if x != 0]
     zeros = [0 for x in lst if x == 0]
     return non_zeros + zeros
+
 
 
 def find_uniq(lst: list) -> float:
